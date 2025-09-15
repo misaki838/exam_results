@@ -1,0 +1,1 @@
+task_id:"aZszGl3_IJGhhZVYWzSje" situation_id:"LtFaaXWGjKFUqcCLdAU3d" check_item:{check_item_id:"1XW3rl7Ct8kl_XY5JdLOr" command:{command_id:"MjCWOkJZZ3edXpJw-s5cQ" command_line:"progate diagnose"}} check_item:{check_item_id:"owyIRE7GuXLh6fEPUGo-d" command:{command_id:"oPrY9EAG1bJOxllcvUV2P" command_line:"npm run test"}}
